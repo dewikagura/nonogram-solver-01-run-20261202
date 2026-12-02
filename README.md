@@ -26,8 +26,9 @@ installed). One run answers all 10 instances of a set.
 ## Determinism
 
 All budgets are counted in work (line solves, probes, search nodes), never
-in wall-clock time. There are no clock reads, no randomness, no environment
-reads and no network access, so two runs write byte-identical outputs.
+in wall-clock time. There are no clock reads, no randomness and no network
+access; the only environment reads are the two sanctioned input/output
+directory variables, so two runs write byte-identical outputs.
 
 ## Local test
 
